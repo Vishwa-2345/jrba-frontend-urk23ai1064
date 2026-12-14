@@ -78,6 +78,16 @@ function createProductCard(product) {
 // AI-assisted (Antigravity), checked by me
 function renderProducts(products) {
   productGrid.replaceChildren();
+  resultCountEl.textContent = `Showing ${products.length} of ${allProducts.length} products`;
+
+  if (products.length === 0) {
+    const emptyMsg = document.createElement("p");
+    emptyMsg.className = "empty-message";
+    emptyMsg.textContent = "No products match your search.";
+    productGrid.appendChild(emptyMsg);
+    return;
+  }
+
   const fragment = document.createDocumentFragment();
   products.forEach((product) => {
     fragment.appendChild(createProductCard(product));
