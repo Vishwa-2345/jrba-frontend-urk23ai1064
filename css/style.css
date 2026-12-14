@@ -278,3 +278,24 @@ img {
 .footer-inner p {
   margin: 0;
 }
+
+/* AI-assisted (Antigravity), checked by me */
+#product-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+/* AI-assisted (Antigravity), checked by me */
+@media (min-width: 600px) {
+  #product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* AI-assisted (Antigravity), checked by me */
+@media (min-width: 1024px) {
+  #product-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
