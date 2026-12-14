@@ -37,6 +37,8 @@ function createProductCard(product) {
   const img = document.createElement("img");
   img.src = `https://placehold.co/300x200?text=${encodeURIComponent(product.id)}`;
   img.alt = product.name;
+  img.width = 300;
+  img.height = 200;
 
   const title = document.createElement("h3");
   title.textContent = product.name;
