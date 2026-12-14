@@ -122,12 +122,22 @@ function updateFilterButtonStates() {
 
 // AI-assisted (Antigravity), checked by me
 function applyFilters() {
+  const normalizedQuery = searchQuery.trim().toLowerCase();
   const filtered = allProducts.filter((product) => {
     const matchesCategory =
       activeCategory === "All" || product.category === activeCategory;
-    return matchesCategory;
+    const matchesSearch =
+      normalizedQuery === "" ||
+      product.name.toLowerCase().includes(normalizedQuery);
+    return matchesCategory && matchesSearch;
   });
   renderProducts(filtered);
 }
+
+// AI-assisted (Antigravity), checked by me
+searchInput.addEventListener("input", (event) => {
+  searchQuery = event.target.value;
+  applyFilters();
+});
 
 document.addEventListener("DOMContentLoaded", loadProducts);
