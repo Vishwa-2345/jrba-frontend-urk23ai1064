@@ -1,102 +1,12 @@
 [
-  {
-    "id": 1,
-    "name": "Pollachi Cold-Pressed Coconut Oil",
-    "category": "Oils",
-    "price": 320,
-    "unit": "500 ml",
-    "origin": "Pollachi, Coimbatore",
-    "description": "Unrefined wood-pressed virgin coconut oil made from sun-dried Pollachi coconuts.",
-    "inStock": true
-  },
-  {
-    "id": 2,
-    "name": "Mapillai Samba Red Rice",
-    "category": "Grains & Millets",
-    "price": 145,
-    "unit": "1 kg",
-    "origin": "Thondamuthur, Coimbatore",
-    "description": "Traditional unpolished red rice rich in iron and fiber, grown without synthetic pesticides.",
-    "inStock": true
-  },
-  {
-    "id": 3,
-    "name": "Siruvani Wild Forest Honey",
-    "category": "Sweeteners",
-    "price": 450,
-    "unit": "500 g",
-    "origin": "Siruvani Foothills",
-    "description": "Raw, unfiltered multifloral honey harvested sustainably from the Western Ghats.",
-    "inStock": true
-  },
-  {
-    "id": 4,
-    "name": "Erode Organic Turmeric Powder",
-    "category": "Spices & Powders",
-    "price": 120,
-    "unit": "250 g",
-    "origin": "Erode, Tamil Nadu",
-    "description": "High-curcumin single-origin turmeric sun-dried and stone-ground in small batches.",
-    "inStock": true
-  },
-  {
-    "id": 5,
-    "name": "Kongu Palm Jaggery (Karupatti)",
-    "category": "Sweeteners",
-    "price": 180,
-    "unit": "500 g",
-    "origin": "Udumalpet",
-    "description": "Natural unrefined palm jaggery made from fresh neera sap with no chemical clarifiers.",
-    "inStock": true
-  },
-  {
-    "id": 6,
-    "name": "Nilgiri Organic Green Tea",
-    "category": "Beverages",
-    "price": 240,
-    "unit": "100 g",
-    "origin": "Coonoor, Nilgiris",
-    "description": "Whole-leaf high-elevation green tea with a crisp floral aroma and clean finish.",
-    "inStock": true
-  },
-  {
-    "id": 7,
-    "name": "Wood-Pressed Groundnut Oil",
-    "category": "Oils",
-    "price": 290,
-    "unit": "500 ml",
-    "origin": "Avinashi, Tamil Nadu",
-    "description": "Aromatic cold-pressed groundnut oil ideal for everyday South Indian cooking.",
-    "inStock": true
-  },
-  {
-    "id": 8,
-    "name": "Thinai (Foxtail Millet)",
-    "category": "Grains & Millets",
-    "price": 110,
-    "unit": "1 kg",
-    "origin": "Kinathukadavu, Coimbatore",
-    "description": "Rain-fed organic foxtail millet, a wholesome gluten-free staple for pongal and upma.",
-    "inStock": true
-  },
-  {
-    "id": 9,
-    "name": "Shade-Dried Moringa Leaf Powder",
-    "category": "Spices & Powders",
-    "price": 150,
-    "unit": "200 g",
-    "origin": "Mettupalayam",
-    "description": "Nutrient-dense drumstick leaf powder dried in the shade to preserve natural greens.",
-    "inStock": false
-  },
-  {
-    "id": 10,
-    "name": "Kangeyam A2 Cultured Ghee",
-    "category": "Dairy",
-    "price": 680,
-    "unit": "500 ml",
-    "origin": "Kangeyam, Tamil Nadu",
-    "description": "Slow-simmered bilona ghee churned from curd of free-grazing native Kangeyam cows.",
-    "inStock": true
-  }
+ { "id": "P01", "name": "Foxtail Millet 1 kg", "category": "Millets", "price": 120, "inStock": true },
+ { "id": "P02", "name": "Little Millet 1 kg", "category": "Millets", "price": 110, "inStock": true },
+ { "id": "P03", "name": "Kodo Millet 1 kg", "category": "Millets", "price": 130, "inStock": false },
+ { "id": "P04", "name": "Cold-pressed Groundnut Oil 1 L", "category": "Oils", "price": 320, "inStock": true },
+ { "id": "P05", "name": "Cold-pressed Sesame Oil 1 L", "category": "Oils", "price": 450, "inStock": true },
+ { "id": "P06", "name": "Coconut Oil 500 ml", "category": "Oils", "price": 210, "inStock": false },
+ { "id": "P07", "name": "Turmeric Powder 200 g", "category": "Spices", "price": 90, "inStock": true },
+ { "id": "P08", "name": "Sambar Powder 200 g", "category": "Spices", "price": 85, "inStock": true },
+ { "id": "P09", "name": "Ragi Murukku 200 g", "category": "Snacks", "price": 70, "inStock": true },
+ { "id": "P10", "name": "Millet Laddu (pack of 6)", "category": "Snacks", "price": 150, "inStock": true }
 ]
