@@ -21,10 +21,67 @@ async function loadProducts() {
     }
     allProducts = await response.json();
     statusEl.textContent = "";
+    renderProducts(allProducts);
   } catch (error) {
     console.error("Failed to load products:", error);
     statusEl.textContent = "Sorry, products could not be loaded. Please refresh.";
   }
+}
+
+// AI-assisted (Antigravity), checked by me
+function createProductCard(product) {
+  const card = document.createElement("article");
+  card.className = "product-card";
+
+  const img = document.createElement("img");
+  img.src = `https://placehold.co/300x200?text=${encodeURIComponent(product.id)}`;
+  img.alt = product.name;
+
+  const title = document.createElement("h3");
+  title.textContent = product.name;
+
+  const category = document.createElement("p");
+  category.className = "category";
+  category.textContent = product.category;
+
+  const price = document.createElement("p");
+  price.className = "price";
+  price.textContent = product.price.toLocaleString("en-IN", {
+    style: "currency",
+    currency: "INR"
+  });
+
+  card.append(img, title, category, price);
+
+  if (!product.inStock) {
+    const stockBadge = document.createElement("p");
+    stockBadge.className = "stock-status";
+    stockBadge.textContent = "Out of stock";
+    card.appendChild(stockBadge);
+  }
+
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "add-btn";
+  button.textContent = "Add to cart";
+  if (!product.inStock) {
+    button.disabled = true;
+  } else {
+    button.addEventListener("click", () => addToCart(product));
+  }
+
+  card.appendChild(button);
+  return card;
+}
+
+// AI-assisted (Antigravity), checked by me
+function renderProducts(products) {
+  productGrid.replaceChildren();
+  const fragment = document.createDocumentFragment();
+  products.forEach((product) => {
+    fragment.appendChild(createProductCard(product));
+  });
+  productGrid.appendChild(fragment);
 }
 
 document.addEventListener("DOMContentLoaded", loadProducts);
