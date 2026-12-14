@@ -21,7 +21,8 @@ async function loadProducts() {
     }
     allProducts = await response.json();
     statusEl.textContent = "";
-    renderProducts(allProducts);
+    renderFilterButtons();
+    applyFilters();
   } catch (error) {
     console.error("Failed to load products:", error);
     statusEl.textContent = "Sorry, products could not be loaded. Please refresh.";
@@ -82,6 +83,51 @@ function renderProducts(products) {
     fragment.appendChild(createProductCard(product));
   });
   productGrid.appendChild(fragment);
+}
+
+// AI-assisted (Antigravity), checked by me
+function renderFilterButtons() {
+  filterButtonsContainer.replaceChildren();
+  CATEGORIES.forEach((category) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "filter-btn";
+    button.textContent = category;
+    button.dataset.category = category;
+    const isSelected = category === activeCategory;
+    button.setAttribute("aria-pressed", String(isSelected));
+    if (isSelected) {
+      button.classList.add("active");
+    }
+
+    button.addEventListener("click", () => {
+      activeCategory = category;
+      updateFilterButtonStates();
+      applyFilters();
+    });
+
+    filterButtonsContainer.appendChild(button);
+  });
+}
+
+// AI-assisted (Antigravity), checked by me
+function updateFilterButtonStates() {
+  const buttons = filterButtonsContainer.querySelectorAll("button");
+  buttons.forEach((btn) => {
+    const isSelected = btn.dataset.category === activeCategory;
+    btn.setAttribute("aria-pressed", String(isSelected));
+    btn.classList.toggle("active", isSelected);
+  });
+}
+
+// AI-assisted (Antigravity), checked by me
+function applyFilters() {
+  const filtered = allProducts.filter((product) => {
+    const matchesCategory =
+      activeCategory === "All" || product.category === activeCategory;
+    return matchesCategory;
+  });
+  renderProducts(filtered);
 }
 
 document.addEventListener("DOMContentLoaded", loadProducts);
