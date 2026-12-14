@@ -35,6 +35,24 @@ img {
 }
 
 /* AI-assisted (Antigravity), checked by me */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background-color: var(--cream);
+  color: var(--text);
+  padding: 0.65rem 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  z-index: 1000;
+}
+
+.skip-link:focus {
+  left: 0.5rem;
+  top: 0.5rem;
+}
+
+/* AI-assisted (Antigravity), checked by me */
 .container {
   width: 100%;
   max-width: 72rem;
@@ -83,6 +101,8 @@ img {
 
 /* AI-assisted (Antigravity), checked by me */
 .nav-links a {
+  display: inline-block;
+  padding: 0.35rem 0.5rem;
   color: #FFFFFF;
   text-decoration: none;
   font-weight: 500;
@@ -182,6 +202,7 @@ img {
 
 /* AI-assisted (Antigravity), checked by me */
 .filter-btn {
+  min-height: 2.75rem;
   padding: 0.5rem 0.9rem;
   border: 1px solid var(--green);
   border-radius: 0.375rem;
@@ -247,8 +268,16 @@ img {
 }
 
 /* AI-assisted (Antigravity), checked by me */
+.stock-status {
+  margin: 0;
+  font-weight: 700;
+  color: #B71C1C;
+}
+
+/* AI-assisted (Antigravity), checked by me */
 .add-btn {
   margin-top: auto;
+  min-height: 2.75rem;
   padding: 0.6rem 1rem;
   border: none;
   border-radius: 0.375rem;
@@ -257,6 +286,13 @@ img {
   font-size: 0.95rem;
   font-weight: 600;
   cursor: pointer;
+}
+
+/* AI-assisted (Antigravity), checked by me */
+.add-btn:disabled {
+  background-color: #616161;
+  color: #FFFFFF;
+  cursor: not-allowed;
 }
 
 /* AI-assisted (Antigravity), checked by me */
